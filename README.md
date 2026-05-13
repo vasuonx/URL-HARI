@@ -29,11 +29,11 @@ Neeche updated Markdown file ready hai – isme maine Credits/Permission, Social
 🔗 Social Links
 
 📺 YouTube Channel:
-→ youtube.com/@YourChannelName
+→ https://www.youtube.com/@hacker_hari_x1
 (Yahan apna real channel link daalein)
 
 📸 Instagram:
-→ instagram.com/YourHandle
+→ https://www.instagram.com/x_.end._?igsh=MWlibzZoOXpwMzBvcA==
 (Yahan apna Instagram profile URL daalein)
 
 ---
